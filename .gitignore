@@ -1,2 +1,4 @@
 ﻿.vs/
 obj/
+config.bat
+node_modules
